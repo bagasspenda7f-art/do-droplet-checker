@@ -1,0 +1,4 @@
+# Satu API token per baris. Salin file ini menjadi tokens.txt
+# (tokens.txt sudah diabaikan oleh .gitignore, jangan pernah di-commit)
+dop_v1_contoh_token_pertama
+dop_v1_contoh_token_kedua
